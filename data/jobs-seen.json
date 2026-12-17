@@ -166,6 +166,8 @@
         "https://himalayas.app/companies/natera/jobs/senior-field-translational-scientist-oncology",
         "https://himalayas.app/companies/abbvie/jobs/finance-lead-sac-dashboard-reporting-coe",
         "https://himalayas.app/companies/brightspeed/jobs/senior-enterprise-business-intelligence-developer",
+        "https://himalayas.app/companies/abbvie/jobs/finance-lead-sac-dashboard-reporting-coe",
+        "https://himalayas.app/companies/brightspeed/jobs/senior-enterprise-business-intelligence-developer",
         "https://himalayas.app/companies/coolsys/jobs/manager-workforce-planning",
         "https://himalayas.app/companies/schoolai/jobs/principal-product-designer",
         "https://himalayas.app/companies/abbvie/jobs/risk-management-lead",
@@ -623,9 +625,7 @@
         "https://himalayas.app/companies/global-health-action/jobs/2027-spring-monitoring-evaluation-and-learning-intern-globally-remote-unpaid",
         "https://himalayas.app/companies/gartner/jobs/specialist-analyst-technology-market-market-sizing-revenue-analysis",
         "https://himalayas.app/companies/yo-ai-labs/jobs/travel-expert-remote",
-        "https://himalayas.app/companies/lifelancer/jobs/us-director-of-clinical-site-monitoring-and-oversight",
-        "https://himalayas.app/companies/yo-ai-labs/jobs/finance-specialist-remote",
-        "https://himalayas.app/companies/yo-ai-labs/jobs/travel-hospitality-culinary-expert-remote"
+        "https://himalayas.app/companies/lifelancer/jobs/us-director-of-clinical-site-monitoring-and-oversight"
       ]
     },
     "source-opennews": {
@@ -692,8 +692,8 @@
         "https://weworkremotely.com/remote-jobs/nielseniq-deployment-lead-eu-cps",
         "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager-uk-defence-primes",
         "https://weworkremotely.com/remote-jobs/lyra-health-data-integration-senior-associate",
-        "https://weworkremotely.com/remote-jobs/nielseniq-campaign-planning-manager",
         "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops",
+        "https://weworkremotely.com/remote-jobs/thomson-reuters-manager-customer-success-managers",
         "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
         "https://weworkremotely.com/remote-jobs/crossfit-director-product-design",
         "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer",
@@ -735,6 +735,7 @@
         "https://weworkremotely.com/remote-jobs/okx-vip-relationship-manager-northeast-asia",
         "https://weworkremotely.com/remote-jobs/okx-institution-growth-business-management-manager",
         "https://weworkremotely.com/remote-jobs/reddit-senior-frontend-software-engineer-consumer-engineering",
+        "https://weworkremotely.com/remote-jobs/nielseniq-campaign-planning-manager",
         "https://weworkremotely.com/remote-jobs/experian-senior-account-executive-strategic-sales",
         "https://weworkremotely.com/remote-jobs/included-health-referral-support-advocate-temp",
         "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
@@ -1133,8 +1134,7 @@
         "https://weworkremotely.com/remote-jobs/beyondtrust-manager-fp-a-corporate-reporting-cash",
         "https://weworkremotely.com/remote-jobs/bitwarden-director-revenue-strategic-finance",
         "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-data",
-        "https://weworkremotely.com/remote-jobs/doximity-client-success-manager-enterprise",
-        "https://weworkremotely.com/remote-jobs/pagerduty-strategic-alliances-senior-manager"
+        "https://weworkremotely.com/remote-jobs/doximity-client-success-manager-enterprise"
       ]
     }
   },
