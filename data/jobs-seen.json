@@ -24,6 +24,8 @@
     },
     "google-alert-any": {
       "seen": [
+        "tag:google.com,2013:googlealerts/feed:15988603951387209417",
+        "tag:google.com,2013:googlealerts/feed:11934321987891192104",
         "tag:google.com,2013:googlealerts/feed:16294472638531179054",
         "tag:google.com,2013:googlealerts/feed:10546570232455913648",
         "tag:google.com,2013:googlealerts/feed:4530335501356297488",
@@ -169,6 +171,8 @@
         "https://himalayas.app/companies/finn-partners/jobs/senior-designer-new-business-and-brand",
         "https://himalayas.app/companies/public-consulting-group/jobs/ai-solutions-analyst",
         "https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/senior-data-analyst-brno-czech-republic-remote",
+        "https://himalayas.app/companies/ge-vernova/jobs/lead-data-librarian-knowledge-specialist",
+        "https://himalayas.app/companies/health-care-service-corporation/jobs/analytics-consultant-1873611792",
         "https://himalayas.app/companies/destination-pet/jobs/data-analyst-data-scientist",
         "https://himalayas.app/companies/seeking-alpha/jobs/senior-product-analyst-b2c-subscription-platform",
         "https://himalayas.app/companies/activate-care/jobs/senior-data-analyst",
@@ -209,8 +213,6 @@
         "https://himalayas.app/companies/biogen/jobs/intern-real-world-data-analytics",
         "https://himalayas.app/companies/webcreek/jobs/senior-customer-experience-research-insights-analyst-nps-qualtrics",
         "https://himalayas.app/companies/cision/jobs/sales-business-analyst-3402032583",
-        "https://himalayas.app/companies/ge-vernova/jobs/lead-data-librarian-knowledge-specialist",
-        "https://himalayas.app/companies/health-care-service-corporation/jobs/analytics-consultant-1873611792",
         "https://himalayas.app/companies/information-and-communications-technology-council/jobs/bilingual-research-policy-analyst-2026-0212",
         "https://himalayas.app/companies/angel-studios/jobs/senior-software-engineer",
         "https://himalayas.app/companies/pharmavite/jobs/associate-manager-web-analytics",
@@ -1162,6 +1164,8 @@
     }
   },
   "sent_urls": [
+    "jobleads.com/us/job/remote-bi-data-visualization-engineer--united-states--e8b5343e0aacd54c096012cb3b8671eb9",
+    "jobleads.com/gb/job/clinical-data-visualization-ai-specialist--united-kingdom--e8767f12f3653ef4897dc19418fe2c91f",
     "mediabistro.com/jobs/3544346628-remote-sports-vfx-motion-graphics-editor-job-at-unrivaled-llc-in-miami",
     "himalayas.app/companies/danaher/jobs/clinical-data-visualization-ai-specialist",
     "jobleads.com/pk/job/remote-data-storytelling-ai-training-specialist--karachi-division--ef6c6d7daad2e6ced6ca449a9e595c899",
