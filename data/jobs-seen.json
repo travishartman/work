@@ -24,6 +24,7 @@
     },
     "google-alert-any": {
       "seen": [
+        "tag:google.com,2013:googlealerts/feed:17737737472555135610",
         "tag:google.com,2013:googlealerts/feed:12202140517198512322",
         "tag:google.com,2013:googlealerts/feed:838199272823711169",
         "tag:google.com,2013:googlealerts/feed:12186244574090909183",
@@ -1171,6 +1172,7 @@
     }
   },
   "sent_urls": [
+    "indeed.com/q-data-visualization-l-remote-anywhere-(work-from-home)-jobs.html",
     "jobleads.com/us/job/remote-video-storyteller-motion-graphics-editor--united-states--e72f2224a8a63cd741d8cf3e065fcb38c",
     "jobvertise.com/job?jobid=39080554",
     "cozyjobs.com/jobs/8a75635d-8c2a-4fc0-974c-b6d0365d2a40/writing-fraud-strategic-insights-and-data-storytelling",
